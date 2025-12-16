@@ -1,0 +1,48 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1765917052049,
+      "tag": "0000_acoustic_jocasta",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1765917199042,
+      "tag": "0001_wild_union_jack",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1765918048219,
+      "tag": "0002_motionless_talisman",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "5",
+      "when": 1765921075780,
+      "tag": "0003_perpetual_dagger",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "5",
+      "when": 1765921607536,
+      "tag": "0004_moaning_paladin",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "5",
+      "when": 1765922343043,
+      "tag": "0005_lovely_roulette",
+      "breakpoints": true
+    }
+  ]
+}
